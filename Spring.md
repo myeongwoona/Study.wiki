@@ -9,6 +9,18 @@
 * web-inf에 있는 파일은 내부에서 밖에 접근이 안된다.<br>
 * 이 방식은 개인이 정한 방식이 아니라 정해진 구조대로 동작하는 거다. (검증된 방식, 제어의 역전 : IOC)
 
-## gg
+## Spring bean
+
+<img src = "https://user-images.githubusercontent.com/104343659/165337555-0bcb0921-187e-4dc4-b2b5-a299ec45bc76.PNG" width="50%" height="50%"><br>
+1. bean 등록<br>
+- bean이란 Spring이 관리하고 있는 자바 파일을 bean이라고 한다.<br>
+- bean은 Annotation 또는 xml 을 사용해서 인지하게 만든다.<br>
+- 주로 변경권한이 있을 때 (Anotation, 내가 만든 클래스), 소스 변경권한이 없을 때 (xml, 외부클래스)<br>
+
+2. Anotation
+-@Component: bean으로 등록
+-@Controller: bean으로 등록 및 controlelr 역활을 한다. 서비스 객체연결 응답 결정.
+-@RequestMapping: 어떻게 control 할건지 처리한다.
+-@Repository: Dao에게 붙인다.
 
 
