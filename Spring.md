@@ -18,9 +18,11 @@
 - 주로 변경권한이 있을 때 (Anotation, 내가 만든 클래스), 소스 변경권한이 없을 때 (xml, 외부클래스)<br>
 
 2. Anotation<br>
--@Component: bean으로 등록<br>
--@Controller: bean으로 등록 및 controlelr 역활을 한다. 서비스 객체연결 응답 결정.<br>
--@RequestMapping: 어떻게 control 할건지 처리한다.<br>
--@Repository: Dao에게 붙인다.<br>
-
+- @Component: bean으로 등록<br>
+- @Controller: bean으로 등록 및 controlelr 역활을 한다. 서비스 객체연결 응답 결정.<br>
+- @RequestMapping: 어떻게 control 할건지 처리한다.<br>
+- @Repository: Dao에게 붙인다.<br>
+- @Autowired: spring에서 이타입으로 생성할 수 있는 객체를 찾는다. (bean중에서)<br>
+              bean중에서 타입이 다수가 있으면 변수이름(id)로 구분.<br>
+              xml, @component 에서 id 설정 가능. 
 
