@@ -17,10 +17,10 @@
 - bean은 Annotation 또는 xml 을 사용해서 인지하게 만든다.<br>
 - 주로 변경권한이 있을 때 (Anotation, 내가 만든 클래스), 소스 변경권한이 없을 때 (xml, 외부클래스)<br>
 
-2. Anotation
--@Component: bean으로 등록
--@Controller: bean으로 등록 및 controlelr 역활을 한다. 서비스 객체연결 응답 결정.
--@RequestMapping: 어떻게 control 할건지 처리한다.
--@Repository: Dao에게 붙인다.
+2. Anotation<br>
+-@Component: bean으로 등록<br>
+-@Controller: bean으로 등록 및 controlelr 역활을 한다. 서비스 객체연결 응답 결정.<br>
+-@RequestMapping: 어떻게 control 할건지 처리한다.<br>
+-@Repository: Dao에게 붙인다.<br>
 
 
