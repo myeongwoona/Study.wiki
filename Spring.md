@@ -22,7 +22,9 @@
 - @Controller: bean으로 등록 및 controlelr 역활을 한다. 서비스 객체연결 응답 결정.<br>
 - @RequestMapping: 어떻게 control 할건지 처리한다.<br>
 - @Repository: Dao에게 붙인다.<br>
-- @Autowired: spring에서 이타입으로 생성할 수 있는 객체를 찾는다. (bean중에서)<br>
-              bean중에서 타입이 다수가 있으면 변수이름(id)로 구분.<br>
-              xml, @component 에서 id 설정 가능. 
+- @Autowired:<br> 
+  => spring에서 이타입으로 생성할 수 있는 객체를 찾는다. (bean중에서)<br>
+  &emsp;bean중에서 타입이 다수가 있으면 변수이름(id)로 구분.<br>
+  &emsp;xml, @component 에서 id 설정 가능. <br>
+=> 스프링에서 DI(Dependency Injection) 의존성 주입 특징 때문에 프레임워크중에서 경쟁력 있다.<br>
 
