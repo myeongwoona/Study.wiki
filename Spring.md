@@ -23,8 +23,18 @@
 - @RequestMapping: 어떻게 control 할건지 처리한다.<br>
 - @Repository: Dao에게 붙인다.<br>
 - @Autowired:<br> 
-  => spring에서 이타입으로 생성할 수 있는 객체를 찾는다. (bean중에서)<br>
-  &emsp;bean중에서 타입이 다수가 있으면 변수이름(id)로 구분.<br>
-  &emsp;xml, @component 에서 id 설정 가능. <br>
-=> 스프링에서 DI(Dependency Injection) 의존성 주입 특징 때문에 프레임워크중에서 경쟁력 있다.<br>
+  =>  spring에서 이타입으로 생성할 수 있는 객체를 찾는다. (bean중에서)<br>
+  &emsp;&emsp;bean중에서 타입이 다수가 있으면 변수이름(id)로 구분.<br>
+  &emsp;&emsp;xml, @component 에서 id 설정 가능. <br>
+  => 스프링에서 DI(Dependency Injection) 의존성 주입 특징 때문에 프레임워크중에서 경쟁력 있다.<br>
+## DI란
 
+- 스프링이 다른 프레임워크와 차별화 되어 제공하는 의존관계 주인 기능<br> 
+- 객체를 직접 생성하는게 아니라 외부에서 생성한 후 주입 시켜주는 방식이다.<br>
+<br>
+1. 사용하는 이유<br> 
+- 종속성이 감소 하기 때문에 변경에 민감하지 않는다.<br>
+- 재사용성을 높여준다.<br>
+- 테스트에 용이하다.<br>
+- 코드를 단순화 시켜준다.<br>
+- 결합도는 낮추면서 유연성, 확장성 향상
