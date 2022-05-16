@@ -42,15 +42,18 @@
 ## Spring 설정 정보
 
 1. pom.xml <br>
+
+2. web.xml <br>
 =>web.xml 웹 어플리케이션 실행시킬 때 DispatcherServlet, ContextLoaderListener, Filter 등을 설정한다.<br>
-=>클라이언트 요청을 처리하는 DisPatcherServlet 정의및, 해당 Servlet이 어떤 URL에 매핑되는지<br>
-=>프로그램 규모가 커지면 클라이언트 요청 또한 다양해질 것이고, 이를 처리할 Dispatcher Servlet도 늘어난다.<br>
+=>클라이언트 요청을 처리하는 DisPatcherServlet 정의및, 해당 Servlet이 어떤 URL에 매핑되는지<br><br>
+=>프로그램 규모가 커지면 클라이언트 요청 또한 다양해질 것이고, 이를 처리할 Dispatcher Servlet도 늘어난다.<br><br>
 &emsp;그래서 모든 Servlet이 공통으로 가져야할 설정들도 있다<br>
 &emsp;즉 Servlet Context 단위가 아닌 Application Context 단위 설정 필요하다<br>
 &emsp;이를 ContextLoaderListener 객체가 처리한다.<br>
 &emsp;이객체는 Application Context 단위의 설정을 생성한다.<br>
-2. web.xml <br>
-=><br>
+=>클라이언트에서 온 요청을 Dispatcher Servlet이 받기전 거치는 부분이 있다. 바로 Filter 객체이다<br>
+&emsp;스프링 시큐리티 필터, 인코딩 필터 등 적용되어있다면 먼저 처리한 후 
+&emsp;Dispatcher Servlet에게 필터링 된 데이터가 전달된다.
 3. servelet.context.xml<br>
 =><br>
 4. rootcontext.xml<br>
